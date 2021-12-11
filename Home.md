@@ -6,4 +6,6 @@ Pour Linux https://projects.raspberrypi.org/en/projects/getting-started-with-the
 
 [console de jeux](https://github.com/anumby-source/raspberry-pico/blob/main/invader/read-me-console-jeux.pdf)
 
+[Périphériques USB sous PICO](https://github.com/anumby-source/raspberry-pico/blob/main/read-me-pico-USB.pdf)
+
 ![image](https://github.com/anumby-source/raspberry-pico/blob/main/thonny.png)
