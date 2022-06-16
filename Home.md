@@ -9,3 +9,5 @@ Pour Linux https://projects.raspberrypi.org/en/projects/getting-started-with-the
 [Périphériques USB sous PICO](https://github.com/anumby-source/raspberry-pico/blob/main/read-me-pico-USB.pdf)
 
 ![image](https://github.com/anumby-source/raspberry-pico/blob/main/thonny.png)
+
+[accès aux codes](https://github.com/anumby-source/raspberry-pico)
