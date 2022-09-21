@@ -50,3 +50,4 @@ amusez vous à transformer le pico en une console de jeux avec les codes [ici](h
 
 [Une guirlande de Noel sous arduino](https://github.com/arnaudrco/exemples/blob/main/guirlande/read-me-guirlande.pdf)
 
+Pour aller plus loin de nombreux [exemples](https://github.com/arnaudrco/exemples/wiki)
