@@ -34,6 +34,7 @@ amusez vous à transformer le pico en une console de jeux avec les codes [ici](h
 
 [accès aux codes](https://github.com/anumby-source/raspberry-pico)
 
+# documentation en pdf
 
 [Des lutins pour programmer des jeux sur esp32](https://github.com/arnaudrco/exemples/blob/main/esp-Sprites/read-me-sprites.pdf)
 
@@ -43,11 +44,7 @@ amusez vous à transformer le pico en une console de jeux avec les codes [ici](h
 
 [réaliser un afficheur à distance avec un vieil écran VGA](https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf)
 
-Archives
-
 [mesurer un courant sur place ou à distance](https://github.com/arnaudrco/exemples/blob/main/read-me-boucle-de-courant.pdf)
-
-[un dé pour donner la direction et l'accélération](https://github.com/arnaudrco/exemples/blob/main/de-accelerometre/de-accelerom%C3%A8tre.mp4)
 
 [Une manette de jeux pour jouer avec la souris sous arduino](https://github.com/arnaudrco/exemples/blob/main/manette-de-jeux-pro/read-me-manette.pdf)
 
