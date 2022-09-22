@@ -5,7 +5,7 @@ Welcome to the raspberry-pico wiki!
 Sommaire:
 
 1. [installation de l'interface Thonny](#installation)
-1. [console de jeux](#console)
+1. [Consoles de jeux](#console)
 1. [afficher la température](#affichage)
 1. [Créer un périphériques USB sous PICO](#USB)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
