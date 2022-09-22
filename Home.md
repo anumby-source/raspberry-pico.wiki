@@ -21,6 +21,15 @@ Pour Linux https://projects.raspberrypi.org/en/projects/getting-started-with-the
 
 ![image](https://github.com/anumby-source/raspberry-pico/blob/main/thonny.png)
 
+# feux
+
+réaliser un feu tricolore [README](https://github.com/anumby-source/raspberry-pico/blob/main/README.md)
+
+![image](https://user-images.githubusercontent.com/90700891/191677661-6b7564fc-ae5b-49f9-b9b0-5f69dbbb2948.png)
+ 
+
+https://user-images.githubusercontent.com/90700891/155980950-a04d671f-70f1-423b-84cb-ca82caa80e65.mp4
+
 # console 
 
 ![image](https://user-images.githubusercontent.com/90700891/191566983-a0c9d86b-397f-4d3c-9434-697bcb1fee7a.png)
