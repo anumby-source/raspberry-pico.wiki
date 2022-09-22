@@ -11,13 +11,12 @@ Sommaire:
 1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
 1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 * [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 * [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 * [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 * [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
-
 
 ***
 Amusez vous à être frugal en dimensionnant à sa juste puissance le processeur ! Pour des applications très peu gourmandes, un simple circuit logique peu suffire. Dans votre boîte à outils, vous allez de l'arduino au esp 32 en montant en puissance de calcul [visio_1](https://github.com/arnaudrco/visio/blob/main/Presentation2021-03_visio_1.pdf)
