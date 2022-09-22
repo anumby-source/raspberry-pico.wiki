@@ -17,11 +17,21 @@ Sommaire:
 ***
 # installation 
 
-installation de l'interface Thonny
+## installation de l'interface Thonny
 
 Pour Linux https://projects.raspberrypi.org/en/projects/getting-started-with-the-pico/2  nous n'avons pas acces au numero de version et Python n'est pas installé sur le pico ; pour les fans du libre et en attendant que Thonny prenne en compte le RP2040, il faut installer manuellement le dépot UF2 rp2-pico-20210902-v1.17 en le copiant dans le répertoire du RP2040 ; procéder à un reboot RP2040 en appuyant sur le bouton BOOTSEL pour tester le blink sous linux ou le micropython RP2040 pour allumer un feu tricolore. Sur internet de nombreux projets sont portés ou décrits sous forme de vidéos mais sans accéder aux sources : nous proposons de créer ensemble un dépôt avec les fichiers UF2 pour les projets que nous avons testés ou créés
 
 ![image](https://github.com/anumby-source/raspberry-pico/blob/main/thonny.png)
+
+## installation de l'interface Arduino 1
+
+![image](https://user-images.githubusercontent.com/90700891/191679716-e2161ec8-bb22-42d0-a038-0dcca6ebd8cb.png)
+
+
+## installation de l'interface Arduino 2
+
+![image](https://user-images.githubusercontent.com/90700891/191679558-3800480d-d955-4630-a791-b612149ff53c.png)
+
 
 # feux
 
@@ -50,6 +60,15 @@ code [ici](https://github.com/anumby-source/raspberry-pico/tree/main/temperature
 
 
 # USB 
+
+amusez vous à transformer votre pico en un périphérique USB pour faire une souris, un clavier ou un piano !
+
+![image](https://user-images.githubusercontent.com/90700891/191679815-5e8cfeca-fba1-43fd-8baa-69d8d4aa7296.png)
+
+le pico prend le controle de la souris en la déplace de 100 pixels !
+
+![image](https://user-images.githubusercontent.com/90700891/191679137-63bb14ff-05da-4aa6-8e18-7d3b5cad5ee2.png)
+
 
 [Périphériques USB sous PICO](https://github.com/anumby-source/raspberry-pico/blob/main/read-me-pico-USB.pdf)
 
