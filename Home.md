@@ -6,7 +6,8 @@ Sommaire:
 
 1. [installation de l'interface Thonny](#installation)
 1. [console de jeux](#console)
-1. [Périphériques USB sous PICO](#USB)
+1. [afficher la température](#affichage)
+1. [Créer un périphériques USB sous PICO](#USB)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
