@@ -34,6 +34,8 @@ Un pico relié à un affichage pour lire la température donnée. Pas de capteur
 
 ![image](https://user-images.githubusercontent.com/90700891/191675969-aa3a8d13-78e8-4aed-9b65-eaced76f28c0.png)
 
+code [ici](https://github.com/anumby-source/raspberry-pico/tree/main/temperature)
+
 
 # USB 
 
