@@ -20,11 +20,11 @@ Sommaire:
 
 
 ***
-Amusez vous à être frugal en dimensionnant à sa juste puissance le processeur ! Pour des applications très peu gourmandes, un simple circuit logique peu suffire. Dans votre boîte à outils, vous allez de l'arduino au esp 32 en montant en puissance de calcul
+Amusez vous à être frugal en dimensionnant à sa juste puissance le processeur ! Pour des applications très peu gourmandes, un simple circuit logique peu suffire. Dans votre boîte à outils, vous allez de l'arduino au esp 32 en montant en puissance de calcul [visio_1](https://github.com/arnaudrco/visio/blob/main/Presentation2021-03_visio_1.pdf)
 
 ![image](https://user-images.githubusercontent.com/90700891/191741342-31bc7554-f7eb-4a48-9568-5a89696c2955.png)
 
-Pour plus de puissance, prendre un processeur avec un jeu réduit d'instruction (RISC reduce instruction set computer) comme le raspberry pi 
+Pour plus de puissance, prendre un processeur avec un jeu réduit d'instruction (RISC reduce instruction set computer) comme le raspberry pi [visio_2](https://github.com/arnaudrco/visio/blob/main/Presentation2021-03_visio_1.pdf)
 
 ![image](https://user-images.githubusercontent.com/90700891/191742130-ed52525f-6ff1-4153-ab06-1b7f039b7281.png)
 
