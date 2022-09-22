@@ -8,8 +8,8 @@ Sommaire:
 1. [Consoles de jeux](#console)
 1. [afficher la température](#affichage)
 1. [Créer un périphériques USB sous PICO](#USB)
-1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki
-1. [Développements de code raspberry](https://github.com/anumby-source/developpements_raspberry)
+1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
@@ -61,11 +61,11 @@ code [ici](https://github.com/anumby-source/raspberry-pico/tree/main/temperature
 
 # USB 
 
-amusez vous à transformer votre pico en un périphérique USB pour faire une souris, un clavier ou un piano !
+amusez vous à transformer votre pico en un périphérique USB pour faire une souris, un clavier ou un piano ! Choisissez la bibliothèque USBHID (human interface device) et amusez vous avec les exemples.
 
 ![image](https://user-images.githubusercontent.com/90700891/191679815-5e8cfeca-fba1-43fd-8baa-69d8d4aa7296.png)
 
-le pico prend le controle de la souris en la déplace de 100 pixels !
+le pico prend le contrôle de la souris et la déplace de 100 pixels toutes les secondes : c'est perturbant !
 
 ![image](https://user-images.githubusercontent.com/90700891/191679137-63bb14ff-05da-4aa6-8e18-7d3b5cad5ee2.png)
 
