@@ -69,12 +69,11 @@ le pico prend le contrôle de la souris et la déplace de 100 pixels toutes les 
 
 ![image](https://user-images.githubusercontent.com/90700891/191679137-63bb14ff-05da-4aa6-8e18-7d3b5cad5ee2.png)
 
-
-[Périphériques USB sous PICO](https://github.com/anumby-source/raspberry-pico/blob/main/read-me-pico-USB.pdf)
-
 [accès aux codes](https://github.com/anumby-source/raspberry-pico)
 
 # documentation en pdf
+
+[Périphériques USB sous PICO](https://github.com/anumby-source/raspberry-pico/blob/main/read-me-pico-USB.pdf)
 
 [Des lutins pour programmer des jeux sur esp32](https://github.com/arnaudrco/exemples/blob/main/esp-Sprites/read-me-sprites.pdf)
 
