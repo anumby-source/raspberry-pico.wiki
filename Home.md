@@ -8,6 +8,8 @@ Sommaire:
 1. [Consoles de jeux](#console)
 1. [afficher la température](#affichage)
 1. [Créer un périphériques USB sous PICO](#USB)
+1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki
+1. [Développements de code raspberry](https://github.com/anumby-source/developpements_raspberry)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
