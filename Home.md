@@ -10,6 +10,7 @@ Sommaire:
 1. [Créer un périphériques USB sous PICO](#USB)
 1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
+1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
@@ -23,12 +24,12 @@ Pour Linux https://projects.raspberrypi.org/en/projects/getting-started-with-the
 
 ![image](https://github.com/anumby-source/raspberry-pico/blob/main/thonny.png)
 
-## installation de l'interface Arduino 1
+## installation de l'interface Arduino1
 
 ![image](https://user-images.githubusercontent.com/90700891/191679716-e2161ec8-bb22-42d0-a038-0dcca6ebd8cb.png)
 
 
-## installation de l'interface Arduino 2
+## installation de l'interface Arduino2
 
 ![image](https://user-images.githubusercontent.com/90700891/191679558-3800480d-d955-4630-a791-b612149ff53c.png)
 
