@@ -20,9 +20,17 @@ Sommaire:
 
 
 ***
-# installation 
+Amusez vous à être frugal en dimensionnant à sa juste puissance le processeur ! Pour des applications très peu gourmandes, un simple circuit logique peu suffire. 
 
-Le module raspberry pico complète notre panoplie arduino et esp
+![image](https://user-images.githubusercontent.com/90700891/191741342-31bc7554-f7eb-4a48-9568-5a89696c2955.png)
+
+Pour plus de puissance, un processeur avec une jeu réduit d'instruction (RISC) comme le raspberry pi 
+
+![image](https://user-images.githubusercontent.com/90700891/191742130-ed52525f-6ff1-4153-ab06-1b7f039b7281.png)
+
+Le module raspberry pico complète notre panoplie 
+
+# installation 
 
 ## installation de l'interface Thonny
 
