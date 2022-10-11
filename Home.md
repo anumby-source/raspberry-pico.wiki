@@ -4,7 +4,7 @@ Welcome to the raspberry-pico wiki!
 
 Sommaire:
 
-1. [installation de l'interface Thonny](#installation)
+1. [installation de l'interface](#installation)
 1. [Consoles de jeux](#console)
 1. [afficher la température](#affichage)
 1. [Créer un périphériques USB sous PICO](#USB)
