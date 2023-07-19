@@ -72,6 +72,11 @@ Un pico relié à un affichage pour lire la température. Pas de capteur : nous 
 
 code [ici](https://github.com/anumby-source/raspberry-pico/tree/main/temperature)
 
+# IR 
+
+télécommande sans fil "IR remote" code [ici](https://docs.sunfounder.com/projects/euler-kit/en/latest/pyproject/py_irremote.html)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/3999f611-d611-44eb-a1f1-dca47c415890)
 
 # USB 
 
