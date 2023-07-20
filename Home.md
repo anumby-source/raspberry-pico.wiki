@@ -76,6 +76,8 @@ code [ici](https://github.com/anumby-source/raspberry-pico/tree/main/temperature
 
 télécommande sans fil "IR remote" code [ici](https://docs.sunfounder.com/projects/euler-kit/en/latest/pyproject/py_irremote.html)
 
+code [py_irremote ici](https://docs.sunfounder.com/projects/euler-kit/en/latest/pyproject/py_irremote.html)
+
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/3999f611-d611-44eb-a1f1-dca47c415890)
 
 # USB 
@@ -94,6 +96,7 @@ le pico prend le contrôle de la souris et la déplace de 100 pixels toutes les 
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8c148dc7-dfc4-4fee-876d-8fba3c97191f)
 
+[code](https://www.freva.com/fr/capteur-de-distance-ultrason-hc-sr04-avec-raspberry-pi-pico/)
 
      from machine import Pin, time_pulse_us
      import time
