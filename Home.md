@@ -90,17 +90,21 @@ le pico prend le contrôle de la souris et la déplace de 100 pixels toutes les 
 
 [accès aux codes](https://github.com/anumby-source/raspberry-pico)
 
+# Distance
 
-from machine import Pin, time_pulse_us
-import time
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8c148dc7-dfc4-4fee-876d-8fba3c97191f)
 
-SOUND_SPEED=340 # Vitesse du son dans l'air
-TRIG_PULSE_DURATION_US=10
 
-trig_pin = Pin(5, Pin.OUT)
-echo_pin = Pin(18, Pin.IN)
+     from machine import Pin, time_pulse_us
+     import time
 
-while True:
+     SOUND_SPEED=340 # Vitesse du son dans l'air
+     TRIG_PULSE_DURATION_US=10
+
+     trig_pin = Pin(5, Pin.OUT)
+     echo_pin = Pin(18, Pin.IN)
+
+     while True:
     # Prepare le signal
     trig_pin.value(0)
     time.sleep_us(5)
