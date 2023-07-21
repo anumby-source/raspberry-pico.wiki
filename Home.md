@@ -12,7 +12,7 @@ Pour plus de puissance, prendre un processeur avec un jeu réduit d'instruction 
 
 ![image](https://user-images.githubusercontent.com/90700891/191742130-ed52525f-6ff1-4153-ab06-1b7f039b7281.png)
 
-Le module raspberry pico complète notre panoplie 
+Le module raspberry pico complète notre panoplie avec les [codes](https://github.com/arnaudrco/CROUS-micro-python/tree/main/Python) 
 
 # installation 
 
