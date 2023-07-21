@@ -2,23 +2,8 @@ Welcome to the raspberry-pico wiki!
 
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-Sommaire:
+Le repair café a fait des séances de réparation au CROUS pendant le confinement en rencontrant beaucoup d'étudiants désemparés. Certains avaient des projets numériques. Il existe des kits très bien faits dans le commerce mais souvent peu accessibles. Comment faire simple et avec peu de moyens avec des modules [esp](https://github.com/arnaudrco/CROUS-micro-python/wiki) ou raspberry pico ?
 
-1. [installation de l'interface](#installation)
-1. [Consoles de jeux](#console)
-1. [afficher la température](#affichage)
-1. [Créer un périphériques USB sous PICO](#USB)
-1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
-1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
-1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
-* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
-* [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
-* [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
-* [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
-
-***
 Amusez vous à être frugal en dimensionnant à sa juste puissance le processeur ! Pour des applications très peu gourmandes, un simple circuit logique peu suffire. Dans votre boîte à outils, vous allez de l'arduino au esp 32 en montant en puissance de calcul [visio_1](https://github.com/arnaudrco/visio/blob/main/Presentation2021-03_visio_1.pdf)
 
 ![image](https://user-images.githubusercontent.com/90700891/191741342-31bc7554-f7eb-4a48-9568-5a89696c2955.png)
@@ -140,5 +125,21 @@ le pico prend le contrôle de la souris et la déplace de 100 pixels toutes les 
 [Une manette de jeux pour jouer avec la souris sous arduino](https://github.com/arnaudrco/exemples/blob/main/manette-de-jeux-pro/read-me-manette.pdf)
 
 [Une guirlande de Noel sous arduino](https://github.com/arnaudrco/exemples/blob/main/guirlande/read-me-guirlande.pdf)
+
+Pages connexes :
+
+1. [installation de l'interface](#installation)
+1. [Consoles de jeux](#console)
+1. [afficher la température](#affichage)
+1. [Créer un périphériques USB sous PICO](#USB)
+1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
+1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+* [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+* [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+* [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 
 Pour aller plus loin de nombreux [exemples](https://github.com/arnaudrco/exemples/wiki)
