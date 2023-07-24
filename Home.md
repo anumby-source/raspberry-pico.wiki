@@ -14,7 +14,37 @@ Le clone a 3 boutons et une diode LED tricolore
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/151ac0bc-a3f7-4a26-a94f-1b0ce6637439)
 
-Il est très économique. Jouons avec pour réparer ou refaire de nouveaux jouets
+Il est très économique. Jouons avec pour réparer ou refaire de nouveaux jouets 
+
+
+https://github.com/anumby-source/raspberry-pico/assets/90700891/479d17c9-26f7-4227-b2de-3c9ebf60305d
+
+     from ws2812 import WS2812
+     import utime
+     import machine
+     power = machine.Pin(11,machine.Pin.OUT)
+     power.value(1)
+     BLACK = (0, 0, 0)
+     RED = (255, 0, 0)
+     YELLOW = (255, 150, 0)
+     GREEN = (0, 255, 0)
+     CYAN = (0, 255, 255)
+     BLUE = (0, 0, 255)
+     PURPLE = (180, 0, 255)
+     WHITE = (255, 255, 255)
+     COLORS = (BLACK, RED, YELLOW, GREEN, CYAN, BLUE, PURPLE, WHITE)
+
+     #led = WS2812(12,1)#WS2812(pin_num,led_count)
+     led = WS2812(23,1)#WS2812(pin_num,led_count)
+
+     while True:
+         print("Beautiful color")
+         for color in COLORS: 
+             led.pixels_fill(color)
+             led.pixels_show()
+             utime.sleep(0.2)
+
+
 
 # séances CROUS
 
