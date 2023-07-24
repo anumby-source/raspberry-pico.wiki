@@ -44,7 +44,11 @@ https://github.com/anumby-source/raspberry-pico/assets/90700891/479d17c9-26f7-42
              led.pixels_show()
              utime.sleep(0.2)
 
+Ce modèle est peu documenté ; la diode multicolore est pin 23 ; après modification  https://wiki.seeedstudio.com/XIAO-RP2040-with-MicroPython/
 
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/80366eca-0ce6-4fe1-b772-d1e3ddf7132e)
+
+Le fichier ws2812.py est disponible [ici](https://github.com/anumby-source/raspberry-pico/blob/main/ws2812.py)
 
 # séances CROUS
 
