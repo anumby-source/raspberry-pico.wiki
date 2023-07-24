@@ -19,6 +19,8 @@ Il est très économique. Jouons avec pour réparer ou refaire de nouveaux jouet
 
 https://github.com/anumby-source/raspberry-pico/assets/90700891/479d17c9-26f7-4227-b2de-3c9ebf60305d
 
+Une bibliothèque est nécessaire pour la diode LED. Le fichier ws2812.py est disponible [ici](https://github.com/anumby-source/raspberry-pico/blob/main/ws2812.py) à charger dans le pico en cliquant sur BOOT tout en le branchant sur la prise USB
+
      from ws2812 import WS2812
      import utime
      import machine
@@ -48,7 +50,7 @@ Ce modèle est peu documenté ; la diode multicolore est pin 23 ; après modific
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/80366eca-0ce6-4fe1-b772-d1e3ddf7132e)
 
-Le fichier ws2812.py est disponible [ici](https://github.com/anumby-source/raspberry-pico/blob/main/ws2812.py)
+
 
 # séances CROUS
 
