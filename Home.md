@@ -23,7 +23,7 @@ En appuyant sur BOOT : cliquez sur BOOT tout en le branchant sur la prise USB po
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/a3d48d94-a278-4883-9c81-8bfc32361d57)
 
-La diode led bleue interne de ce modèle est sur la l'entrée (Pin 25). En ajoutant micropython comme dans les raspberry pico , je fais clignoter la diode led interne
+La diode led bleue interne de ce modèle est sur l'entrée 25 au lieu de 2 sur les modèles britanniques (Pin 25). En ajoutant micropython comme dans les raspberry pico , je fais clignoter la diode led interne
 
      # clignote
 
