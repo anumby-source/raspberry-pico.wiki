@@ -25,6 +25,9 @@ En appuyant sur BOOT : cliquez sur BOOT tout en le branchant sur la prise USB po
 
 Une bibliothèque est nécessaire pour la diode LED. Le fichier ws2812.py est disponible [ici](https://github.com/anumby-source/raspberry-pico/blob/main/ws2812.py) à charger dans le pico 
 
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/17870a3a-881b-4d83-b5df-00cb372173eb)
+
+
      from ws2812 import WS2812
      import utime
      import machine
