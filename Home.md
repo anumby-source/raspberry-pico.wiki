@@ -74,6 +74,14 @@ Ce modèle est peu documenté ; la diode multicolore est pin 23 ; après modific
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/80366eca-0ce6-4fe1-b772-d1e3ddf7132e)
 
+Le schéma complet de ce clone
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/3feb8761-dfac-41bc-a0dc-d7b33e1d734f)
+
+Un micro logiciel spécifique [ici](https://circuitpython.org/board/vcc_gnd_yd_rp2040/)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/fdd359fe-48cf-4f40-b137-d3c1c0d98310)
+
 
 
 # séances CROUS
