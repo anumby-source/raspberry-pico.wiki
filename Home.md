@@ -20,6 +20,10 @@ https://github.com/anumby-source/raspberry-pico/assets/90700891/479d17c9-26f7-42
 
 En appuyant sur BOOT : cliquez sur BOOT tout en le branchant sur la prise USB pour faire apparaître le contenu du pico
 
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/443d73cc-8c2e-4244-88e0-a57ff2035cb5)
+
+Le contenu version constructeur est réduit à 2 fichiers ; ajouter au minimum le [logiciel](https://github.com/arnaudrco/CROUS-micro-python/tree/main/Python)  micropython ou  [circuitpython](https://circuitpython.org/board/vcc_gnd_yd_rp2040/)
+
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/a3d48d94-a278-4883-9c81-8bfc32361d57)
 
 La diode led bleue interne de ce modèle est sur l'entrée 25 au lieu de 2 sur les modèles britanniques (Pin 25). En ajoutant micropython comme dans les raspberry pico , je fais clignoter la diode led interne
