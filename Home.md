@@ -23,6 +23,23 @@ En appuyant sur BOOT : cliquez sur BOOT tout en le branchant sur la prise USB po
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/a3d48d94-a278-4883-9c81-8bfc32361d57)
 
+La diode led bleue interne de ce modèle est sur la l'entrée (Pin 25). En ajoutant micropython comme dans les raspberry pico , je fais clignoter la diode led interne
+
+     # clignote
+
+     from machine import Pin
+     import time
+
+     led = Pin(25, Pin.OUT)
+     led.value(1)
+
+
+     while True:
+         led.value(1)
+         time.sleep(2)
+         led.value(0)
+         time.sleep(1)
+
 Une bibliothèque est nécessaire pour la diode LED. Le fichier ws2812.py est disponible [ici](https://github.com/anumby-source/raspberry-pico/blob/main/ws2812.py) à charger dans le pico 
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/17870a3a-881b-4d83-b5df-00cb372173eb)
