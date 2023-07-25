@@ -2,11 +2,11 @@ Welcome to the raspberry-pico wiki!
 
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-![image](https://user-images.githubusercontent.com/90700891/191741342-31bc7554-f7eb-4a48-9568-5a89696c2955.png)
+Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété même dans le numérique !
 
 # Le raspberry pico 
 
-Un clone du raspberry pico renvoie sur la documentation [raspberry](https://www.raspberrypi.com/documentation/microcontrollers/rp2040.html)
+Le [raspberry](https://www.raspberrypi.com/documentation/microcontrollers/rp2040.html) pico est très économique (4 euros environ). Un clone existe pour 2 euros ! Pour les modules avec wifi, regardez [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/390ed211-4be9-452b-9995-fb8d56d133ea)
 
@@ -15,7 +15,6 @@ Le clone a 3 boutons et une diode LED tricolore
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/151ac0bc-a3f7-4a26-a94f-1b0ce6637439)
 
 Il est très économique. Jouons avec pour réparer ou refaire de nouveaux jouets 
-
 
 https://github.com/anumby-source/raspberry-pico/assets/90700891/479d17c9-26f7-4227-b2de-3c9ebf60305d
 
@@ -82,11 +81,11 @@ Un micro logiciel spécifique [ici](https://circuitpython.org/board/vcc_gnd_yd_r
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/fdd359fe-48cf-4f40-b137-d3c1c0d98310)
 
-
-
 # séances CROUS
 
 Le repair café a fait des séances de réparation au CROUS pendant le confinement en rencontrant beaucoup d'étudiants désemparés. Certains avaient des projets numériques. Il existe des kits très bien faits dans le commerce mais souvent peu accessibles. Comment faire simple et avec peu de moyens avec des modules [esp](https://github.com/arnaudrco/CROUS-micro-python/wiki) ou raspberry pico ?
+
+![image](https://user-images.githubusercontent.com/90700891/191741342-31bc7554-f7eb-4a48-9568-5a89696c2955.png)
 
 Amusez vous à être frugal en dimensionnant à sa juste puissance le processeur ! Pour des applications très peu gourmandes, un simple circuit logique peu suffire. Dans votre boîte à outils, vous allez de l'arduino au esp 32 en montant en puissance de calcul [visio_1](https://github.com/arnaudrco/visio/blob/main/Presentation2021-03_visio_1.pdf)
 
