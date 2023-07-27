@@ -85,6 +85,11 @@ Un micro logiciel spécifique [ici](https://circuitpython.org/board/vcc_gnd_yd_r
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/fdd359fe-48cf-4f40-b137-d3c1c0d98310)
 
+circuitpython a certains avantages https://andywarburton.co.uk/2023/i-asked-chatgpt-which-is-better-circuitpython-or-micropython/
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/d96bb334-e6a0-4dbe-a2fa-f4f9c7ddeaa0)
+
+
 # séances CROUS
 
 Le repair café a fait des séances de réparation au CROUS pendant le confinement en rencontrant beaucoup d'étudiants désemparés. Certains avaient des projets numériques. Il existe des kits très bien faits dans le commerce mais souvent peu accessibles. Comment faire simple et avec peu de moyens avec des modules [esp](https://github.com/arnaudrco/CROUS-micro-python/wiki) ou raspberry pico ?
