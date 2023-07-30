@@ -6,6 +6,8 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 # Le raspberry pico 
 
+Les modules [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) sont maintenant anciens. Testez de nouveaux modules raspberry pico !
+
 Le [raspberry](https://www.raspberrypi.com/documentation/microcontrollers/rp2040.html) pico est très économique (4 euros environ). Un clone existe pour 2 euros ! Pour les modules avec wifi, regardez [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/390ed211-4be9-452b-9995-fb8d56d133ea)
