@@ -97,6 +97,12 @@ Nous allons voir d'autres interfaces logicielles comme Thonny juste après
 
 # séances CROUS
 
+Des [Montages](https://github.com/anumby-source/jouets/wiki/Montages) ou les 
+[jouets](https://github.com/anumby-source/jouets/wiki)sont réalisés en quelques clics en ajoutant un [Processeur](https://github.com/anumby-source/raspberry-pico/wiki#s%C3%A9ances-crous) un  [afficheur](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110) des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs) des [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/378171bb-a429-47a5-adc0-a199b83fe760)
+
+
 Le repair café a fait des séances de réparation au CROUS pendant le confinement en rencontrant beaucoup d'étudiants désemparés. Certains avaient des projets numériques. Il existe des kits très bien faits dans le commerce mais souvent peu accessibles. Comment faire simple et avec peu de moyens avec des modules [esp](https://github.com/arnaudrco/CROUS-micro-python/wiki) ou raspberry pico ?
 
 ![image](https://user-images.githubusercontent.com/90700891/191741342-31bc7554-f7eb-4a48-9568-5a89696c2955.png)
