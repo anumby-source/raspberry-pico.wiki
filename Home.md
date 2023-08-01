@@ -227,8 +227,6 @@ le pico prend le contrôle de la souris et la déplace de 100 pixels toutes les 
 
 [Une guirlande de Noel sous arduino](https://github.com/arnaudrco/exemples/blob/main/guirlande/read-me-guirlande.pdf)
 
-Pages connexes :
-
 1. [installation de l'interface](#installation)
 1. [Consoles de jeux](#console)
 1. [afficher la température](#affichage)
