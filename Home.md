@@ -2,6 +2,14 @@
 
 Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété même dans le numérique !
 
+1. [installation de l'interface](#installation)
+1. [Consoles de jeux](#console)
+1. [afficher la température](#affichage)
+1. [Créer un périphériques USB sous PICO](#USB)
+1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
+1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+
 # Le raspberry pico 
 
 Les modules [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) sont maintenant anciens. Testez de nouveaux modules raspberry pico !
@@ -227,13 +235,7 @@ le pico prend le contrôle de la souris et la déplace de 100 pixels toutes les 
 
 [Une guirlande de Noel sous arduino](https://github.com/arnaudrco/exemples/blob/main/guirlande/read-me-guirlande.pdf)
 
-1. [installation de l'interface](#installation)
-1. [Consoles de jeux](#console)
-1. [afficher la température](#affichage)
-1. [Créer un périphériques USB sous PICO](#USB)
-1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
-1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
-1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+# liens utiles
 
 * [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
 * [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
