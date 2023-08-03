@@ -10,11 +10,11 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
 1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
 
+L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) est vaste ; découvrez des  [montages](https://github.com/anumby-source/jouets/wiki/Montages) en quelques clics pour faire des [jouets](https://github.com/anumby-source/jouets/wiki) avec des [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino), les nouveaux modules [raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki) ou avec du wifi les petits esp [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+
 # Le raspberry pico 
 
-Les modules [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) sont maintenant anciens. Testez de nouveaux modules raspberry pico !
-
-Le [raspberry](https://www.raspberrypi.com/documentation/microcontrollers/rp2040.html) pico est très économique (4 euros environ). Un clone existe pour 2 euros ! Pour les modules avec wifi, regardez [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+Le [raspberry](https://www.raspberrypi.com/documentation/microcontrollers/rp2040.html) pico est très économique (4 euros environ). Un clone existe pour 2 euros ! 
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/390ed211-4be9-452b-9995-fb8d56d133ea)
 
