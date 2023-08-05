@@ -44,12 +44,22 @@ La diode led bleue interne de ce modèle est sur l'entrée 25 au lieu de 2 sur l
      led = Pin(25, Pin.OUT)
      led.value(1)
 
-
      while True:
          led.value(1)
          time.sleep(2)
          led.value(0)
          time.sleep(1)
+
+## lire la température
+
+le pico possède un bon capteur de température. J'utilise le convertisseur analogique vers digital ( ADC ) :
+
+     from machine import ADC
+
+     while True:
+         sensor_temp = ADC(4)
+         temperature = sensor_temp.read_u16() 
+         print (temperature)
 
 Une bibliothèque est nécessaire pour la diode LED. Le fichier ws2812.py est disponible [ici](https://github.com/anumby-source/raspberry-pico/blob/main/ws2812.py) à charger dans le pico 
 
