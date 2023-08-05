@@ -255,6 +255,21 @@ le pico prend le contrôle de la souris et la déplace de 100 pixels toutes les 
 
 [Une guirlande de Noel sous arduino](https://github.com/arnaudrco/exemples/blob/main/guirlande/read-me-guirlande.pdf)
 
+# références
+
+## jouer à des jeux vidéos
+
+lire Rendering And Display Composition [Doom](https://kilograham.github.io/rp2040-doom/rendering.html)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8ebda12b-dfe1-4f65-9439-a636295cf5fd)
+
+## tutos
+
+Comment choisir ? J'aime bien les revues comme Elektor [source](https://www.elektormagazine.com/news/introducing-raspberry-pi-rp2040-microcontroller-pico-board)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/0d30d6b6-1ddb-4363-b0e6-050914c4dd66)
+
+
 # liens utiles
 
 * [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
