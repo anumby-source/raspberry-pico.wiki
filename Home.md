@@ -54,6 +54,7 @@ La diode led bleue interne de ce modèle est sur l'entrée 25 au lieu de 2 sur l
 
 le pico possède un bon capteur de température. J'utilise le convertisseur analogique vers digital ( ADC ) :
 
+     # lire la température
      from machine import ADC
 
      while True:
