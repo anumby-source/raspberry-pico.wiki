@@ -99,7 +99,7 @@ circuitpython a certains avantages pour les librairies de composants [ici](https
 
 L'interface Mu que je recommande pour circuitpython donne accès directement aux fichiers avec une bonne console de communication nommée REPL (Read Eval Print Loop )
 
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/eecd5517-5ece-4c47-8c88-39e966cd1208)
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/b5231c18-6b7a-4133-8f9c-cfe065d7565e)
 
 ![Mu](https://github.com/anumby-source/raspberry-pico/assets/90700891/fd8a2f0e-325d-4e98-a91e-9821beed57b6)
 
