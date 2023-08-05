@@ -100,6 +100,8 @@ Ce modèle est peu documenté ; la diode multicolore est pin 23 ; après modific
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/80366eca-0ce6-4fe1-b772-d1e3ddf7132e)
 
+## afficher la température par le nombre de flash de la led et une couleur
+
 Pico pour lire la température avec des bips pour les unités (3 pour 23 degrés ) et la couleur (rampe de couleur ) sur la LED code [ici](https://github.com/anumby-source/raspberry-pico/blob/main/temperature.py)
 
 https://github.com/anumby-source/raspberry-pico/assets/90700891/e08c4a4c-3c95-4d25-b614-ec482bed10fc
