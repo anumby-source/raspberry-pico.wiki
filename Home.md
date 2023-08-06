@@ -176,6 +176,12 @@ Pour Linux https://projects.raspberrypi.org/en/projects/getting-started-with-the
 
 ![image](https://github.com/anumby-source/raspberry-pico/blob/main/thonny.png)
 
+## installation des "paquets"
+
+Pas facile pour un nouvel utilisateur à trouver ; les librairies sont dans outils > gérer les paquets ; très pratique pour ajouter des composants 
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/04b03826-b334-4737-8779-15cef028ec6d)
+
 ## installation de l'interface Arduino1
 
 ![image](https://user-images.githubusercontent.com/90700891/191679716-e2161ec8-bb22-42d0-a038-0dcca6ebd8cb.png)
