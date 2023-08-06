@@ -22,7 +22,7 @@ Le clone a 3 boutons et une diode LED tricolore
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/151ac0bc-a3f7-4a26-a94f-1b0ce6637439)
 
-Il est très économique. Jouons avec pour réparer ou refaire de nouveaux jouets 
+Il est très économique. Jouons avec pour réparer ou refaire de nouveaux jouets avec ce module plein de boutons et une drôle de led qui prend toutes les couleurs 
 
 https://github.com/anumby-source/raspberry-pico/assets/90700891/479d17c9-26f7-4227-b2de-3c9ebf60305d
 
@@ -106,7 +106,16 @@ Comment réaliser avec ce module un montage sans composant pour donner la tempé
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/7f22e38d-c515-44fa-aee0-41aa79ba99e5)
 
-Nous utilisons la led de couleur
+Nous utilisons la led de couleur : nous pouvons faire varier la couleur avec une  roue de couleur ( wheel) variant du rouge chaud au bleu froid.
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/d9463748-b5f3-4597-b80c-a7e333e0338c)
+
+Le programme utilise la librairie de la led (ws2812)
+
+     # roue de couleur de rouge > vert > bleu
+     for pos in range (255):
+         led.pixels_fill(led.wheel(pos))
+         led.pixels_show()
 
 Pico pour lire la température avec des bips pour les unités (3 pour 23 degrés ) et la couleur (rampe de couleur ) sur la LED code [ici](https://github.com/anumby-source/raspberry-pico/blob/main/temperature.py)
 
