@@ -129,13 +129,19 @@ Un micro logiciel spécifique [ici](https://circuitpython.org/board/vcc_gnd_yd_r
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/fdd359fe-48cf-4f40-b137-d3c1c0d98310)
 
-circuitpython a certains avantages pour les librairies de composants [ici](https://andywarburton.co.uk/2023/i-asked-chatgpt-which-is-better-circuitpython-or-micropython/)
+## circuitpython
+
+Le fonctionnement sous circuitpython est très différent au démarrage que micropython ; circuitpython a certains avantages pour les librairies de composants comme ceux vendus par Adafruit [ici](https://andywarburton.co.uk/2023/i-asked-chatgpt-which-is-better-circuitpython-or-micropython/). 
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/d96bb334-e6a0-4dbe-a2fa-f4f9c7ddeaa0)
+
+## Mu
 
 L'interface Mu que je recommande pour circuitpython donne accès directement aux fichiers avec une bonne console de communication nommée REPL (Read Eval Print Loop )
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/b5231c18-6b7a-4133-8f9c-cfe065d7565e)
+
+
 
 ![Mu](https://github.com/anumby-source/raspberry-pico/assets/90700891/fd8a2f0e-325d-4e98-a91e-9821beed57b6)
 
