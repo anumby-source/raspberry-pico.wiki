@@ -180,6 +180,10 @@ Pour Linux https://projects.raspberrypi.org/en/projects/getting-started-with-the
 
 Pas facile pour un nouvel utilisateur à trouver ; les librairies sont dans outils > gérer les paquets ; très pratique pour ajouter des composants 
 
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/ecc3c764-b7a9-4325-8c2d-7b5050b42f5b)
+
+Je rentre le nom du composant (ici neopixel)
+
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/04b03826-b334-4737-8779-15cef028ec6d)
 
 ## installation de l'interface Arduino1
