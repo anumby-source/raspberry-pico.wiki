@@ -38,13 +38,13 @@ La diode led bleue interne de ce modèle est sur l'entrée 25 au lieu de 2 sur l
 
      # clignote
 
-     from machine import Pin
-     import time
+    from machine import Pin
+    import time
 
-     led = Pin(25, Pin.OUT)
-     led.value(1)
+    led = Pin(25, Pin.OUT)
+    led.value(1)
 
-     while True:
+    while True:
          led.value(1)
          time.sleep(2)
          led.value(0)
