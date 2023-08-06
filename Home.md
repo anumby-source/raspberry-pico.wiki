@@ -38,19 +38,17 @@ La diode led bleue interne de ce modèle est sur l'entrée 25 au lieu de 2 sur l
 
      # clignote
 
-    from machine import Pin
-    import time
+     from machine import Pin
+     import time
 
-    led = Pin(25, Pin.OUT)
-    led.value(1)
+     led = Pin(25, Pin.OUT)
+     led.value(1)
 
-    while True:
-         led.value(1)
-         time.sleep(2)
-         led.value(0)
-         time.sleep(1)
-
-## lire la température
+     while True:
+          led.value(1)
+          time.sleep(2)
+          led.value(0)
+          time.sleep(1)
 
 le pico possède un bon capteur de température. J'utilise le convertisseur analogique vers digital ( ADC ) :
 
