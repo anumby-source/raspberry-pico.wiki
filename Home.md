@@ -110,7 +110,7 @@ Nous utilisons la led de couleur : nous pouvons faire varier la couleur avec une
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/d9463748-b5f3-4597-b80c-a7e333e0338c)
 
-Le programme utilise la librairie de la led (ws2812)
+Le programme utilise la librairie de la led (ws2812) : wheel() varie de 0 à 255 et retourne une matrice (R,G,B) avec les trois couleurs 
 
      # roue de couleur de rouge > vert > bleu
      for pos in range (255):
