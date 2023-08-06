@@ -100,7 +100,13 @@ Ce modèle est peu documenté ; la diode multicolore est pin 23 ; après modific
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/80366eca-0ce6-4fe1-b772-d1e3ddf7132e)
 
-## afficher la température par le nombre de flash de la led et une couleur
+## Premier montage sans composant Big Ben
+
+Comment réaliser avec ce module un montage sans composant pour donner la température ? Big Ben sonne des coups d'horloge pour les heures. Nous allons utiliser la led bleue "power" pour afficher la température par le nombre de flash des unités : 1 pour 1 degré ou 21 degrés , 2 pour 2 degrés ou 21 degrés 
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/7f22e38d-c515-44fa-aee0-41aa79ba99e5)
+
+Nous utilisons la led de couleur
 
 Pico pour lire la température avec des bips pour les unités (3 pour 23 degrés ) et la couleur (rampe de couleur ) sur la LED code [ici](https://github.com/anumby-source/raspberry-pico/blob/main/temperature.py)
 
