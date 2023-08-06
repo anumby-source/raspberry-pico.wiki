@@ -50,7 +50,7 @@ La diode led bleue interne de ce modèle est sur l'entrée 25 au lieu de 2 sur l
           led.value(0)
           time.sleep(1)
 
-le pico possède un bon capteur de température. J'utilise le convertisseur analogique vers digital ( ADC ) :
+Comment avoir la température ? le pico possède un capteur de température interne dans la puce. J'utilise le convertisseur analogique vers digital ( ADC ) ; je peux avoir sa valeur ( 0 à 65535 )
 
     # lire la température
     from machine import ADC
@@ -60,7 +60,7 @@ le pico possède un bon capteur de température. J'utilise le convertisseur anal
          temperature = sensor_temp.read_u16() 
          print (temperature)
 
-La valeur de sortie du convertisseur est brute et j'ai ajouté un affichage [ici](https://github.com/anumby-source/raspberry-pico/wiki#affichage)
+La valeur de sortie du convertisseur est brute ; il faut l'étalonner pour avoir des degrés ; pour rajouter un écran j'ai ajouté un affichage [ici](https://github.com/anumby-source/raspberry-pico/wiki#affichage)
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/56175f52-bab0-4b47-88b3-497c34a562fc)
 
