@@ -186,6 +186,11 @@ Je rentre le nom du composant (ici neopixel)
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/04b03826-b334-4737-8779-15cef028ec6d)
 
+Je peux installer à partir d'un fichier 
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/d110aec2-1e37-42ea-a062-ccef7f04bb9e)
+
+
 ## installation de l'interface Arduino1
 
 ![image](https://user-images.githubusercontent.com/90700891/191679716-e2161ec8-bb22-42d0-a038-0dcca6ebd8cb.png)
