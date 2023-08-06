@@ -36,10 +36,10 @@ Le contenu version constructeur est réduit à 2 fichiers ; ajouter au minimum l
 
 La diode led bleue interne de ce modèle est sur l'entrée 25 au lieu de 2 sur les modèles britanniques (Pin 25). En ajoutant micropython comme dans les raspberry pico , je fais clignoter la diode led interne
 
-     # clignote
+    # clignote
 
-     from machine import Pin
-     import time
+    from machine import Pin
+    import time
 
      led = Pin(25, Pin.OUT)
      led.value(1)
