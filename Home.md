@@ -18,10 +18,9 @@ Rust : Un langage qui offre à tous le pouvoir de construire des logiciels fiabl
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/302d160e-8118-4344-afee-e6c4f0a3ca2b)
 
-apprendre [rust](https://github.com/anumby-source/jouets/wiki/Rust)
+Comme dans 2001, l’Odyssée de l’espace : HAL permet de jouer à [rust](https://github.com/anumby-source/jouets/wiki/Rust)
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/32487053-fec5-45fc-8cb9-954fb38568f5)
-
 
 # Le raspberry pico 
 
