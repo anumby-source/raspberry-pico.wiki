@@ -14,9 +14,13 @@ L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino
 
 # Programme RUST sur pico
 
-Je programme en RUST sur  [pico](https://www.franksworld.com/2022/02/07/rust-runs-on-everything-including-the-raspberry-pi-pico/)
+Rust : Un langage qui offre à tous le pouvoir de construire des logiciels fiables et efficaces dit le site. Je programme en RUST sur  [pico](https://www.franksworld.com/2022/02/07/rust-runs-on-everything-including-the-raspberry-pi-pico/)
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/302d160e-8118-4344-afee-e6c4f0a3ca2b)
+
+apprendre [rust](https://github.com/anumby-source/jouets/wiki/Rust)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/32487053-fec5-45fc-8cb9-954fb38568f5)
 
 
 # Le raspberry pico 
@@ -325,6 +329,7 @@ Comment choisir ? J'aime bien les revues comme Elektor [source](https://www.elek
 
 # liens utiles
 
+* [Rust](https://github.com/anumby-source/jouets/wiki/Rust)
 * [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
 * [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 * [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
