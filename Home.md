@@ -328,6 +328,7 @@ Comment choisir ? J'aime bien les revues comme Elektor [source](https://www.elek
 
 # liens utiles
 
+* [Math](https://github.com/anumby-source/jouets/wiki/Math)
 * [Rust](https://github.com/anumby-source/jouets/wiki/Rust)
 * [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
 * [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
