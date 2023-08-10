@@ -12,6 +12,13 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) est vaste ; découvrez des  [montages](https://github.com/anumby-source/jouets/wiki/Montages) en quelques clics pour faire des [jouets](https://github.com/anumby-source/jouets/wiki) avec des [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino), les nouveaux modules [raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki) ou avec du wifi les petits esp [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
+# Programme RUST sur pico
+
+Je programme en RUST sur  [pico](https://www.franksworld.com/2022/02/07/rust-runs-on-everything-including-the-raspberry-pi-pico/)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/302d160e-8118-4344-afee-e6c4f0a3ca2b)
+
+
 # Le raspberry pico 
 
 Le [raspberry](https://www.raspberrypi.com/documentation/microcontrollers/rp2040.html) pico est très économique (4 euros environ). Un clone existe pour 2 euros ! 
