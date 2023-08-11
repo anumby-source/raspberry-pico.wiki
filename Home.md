@@ -2,7 +2,7 @@
 
 # Linux sur pico
 
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c93b7f45-4025-45f2-b1ef-ed680a83a2e6)
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/4d5ecf8c-65b9-410d-8045-8e43ad65d6d6)
 
 Linux en version minimale avec [fuzix-on-raspberry-pi-pico](https://www.raspberrypi.com/news/how-to-get-started-with-fuzix-on-raspberry-pi-pico/)
 
