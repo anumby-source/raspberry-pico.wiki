@@ -28,6 +28,9 @@ Comme dans 2001, l’Odyssée de l’espace : HAL permet de jouer à [rust](htt
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/32487053-fec5-45fc-8cb9-954fb38568f5)
 
+
+A lire sur le site https://www.repaircafe-orsay.org/reprise-des-activites-dete/
+
 # Le raspberry pico 
 
 Le [raspberry](https://www.raspberrypi.com/documentation/microcontrollers/rp2040.html) pico est très économique (4 euros environ). Un clone existe pour 2 euros ! 
