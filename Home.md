@@ -2,6 +2,12 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
+# Pico avec l'environnement Arduino
+
+Le Pico est utilisable avec l'environnement Arduino [ici](https://www.upesy.fr/blogs/tutorials/install-raspberry-pi-pico-on-arduino-ide-software#) en prenant dans les préférences https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/b5ef3a87-fb7e-426c-802e-eefc96ecc6ee)
+
 # Linux sur pico
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/4d5ecf8c-65b9-410d-8045-8e43ad65d6d6)
