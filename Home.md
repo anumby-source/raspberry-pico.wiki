@@ -2,6 +2,38 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
+# Pico a du cœur
+
+Le Pico a 2 coeurs ; essayez le programme multicore avec 2 boucles loop() et loop1()
+
+     // The normal, core0 setup
+     void setup() {
+       Serial.begin(115200);
+       delay(5000);
+     }
+
+     void loop() {
+       Serial.printf("C0: Blue leader standing by...\n");
+       delay(1000);
+     }
+
+// Running on core1
+void setup1() {
+  delay(5000);
+  Serial.printf("C1: Red leader standing by...\n");
+}
+
+void loop1() {
+  Serial.printf("C1: Stay on target...\n");
+  delay(500);
+}
+
+
+les 2 cœurs C0 et C1 répondent simultanément 
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/03e930cd-0787-4003-86a0-effd35e3ef74)
+
+
 # Pico avec l'environnement Arduino
 
 Le Pico est utilisable avec l'environnement Arduino [ici](https://www.upesy.fr/blogs/tutorials/install-raspberry-pi-pico-on-arduino-ide-software#) en copiant dans les préférences :
