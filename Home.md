@@ -17,16 +17,16 @@ Le Pico a 2 coeurs ; essayez le programme multicore avec 2 boucles loop() et loo
        delay(1000);
      }
 
-// Running on core1
-void setup1() {
-  delay(5000);
-  Serial.printf("C1: Red leader standing by...\n");
-}
+     // Running on core1     
+     void setup1() {
+       delay(5000);
+       Serial.printf("C1: Red leader standing by...\n");
+     }
 
-void loop1() {
-  Serial.printf("C1: Stay on target...\n");
-  delay(500);
-}
+     void loop1() {
+       Serial.printf("C1: Stay on target...\n");
+       delay(500);
+     }
 
 
 les 2 cœurs C0 et C1 répondent simultanément 
