@@ -4,7 +4,7 @@
 
 # Pico a du cœur
 
-Le Pico a 2 coeurs ; essayez le programme multicore avec 2 boucles loop() et loop1()
+Le Pico a 2 coeurs ; je reprends les fichiers >> exemples >> RP2040 ; essayez le programme "multicore" avec 2 boucles loop() et loop1()
 
      // The normal, core0 setup
      void setup() {
