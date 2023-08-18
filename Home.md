@@ -4,7 +4,9 @@
 
 # Pico avec l'environnement Arduino
 
-Le Pico est utilisable avec l'environnement Arduino [ici](https://www.upesy.fr/blogs/tutorials/install-raspberry-pi-pico-on-arduino-ide-software#) en prenant dans les préférences https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+Le Pico est utilisable avec l'environnement Arduino [ici](https://www.upesy.fr/blogs/tutorials/install-raspberry-pi-pico-on-arduino-ide-software#) en copiant dans les préférences :
+
+     https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/7c4c7268-168b-4e77-8062-b7bbdf80c5db)
 
@@ -14,7 +16,7 @@ J'installe le gestionnaire des cartes
 
 Et je choisis ma carte
 
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/e062e7e0-8846-40ab-82e2-1e9d10c6c9db)
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/734362a9-05b2-4117-8bb2-640ec81d1236)
 
 
 # Linux sur pico
