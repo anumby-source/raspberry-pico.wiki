@@ -2,6 +2,13 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
+# Pico joue de la sirène
+
+Ce n'est pas du mozart encore ; très simple à monter ; un buzzer sur la carte et Pico peut jouer de la musique
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/00f873ac-ce5d-4284-a6f6-76ac353b784f)
+
+
 # Pico a du cœur
 
 Le Pico a 2 coeurs ; je reprends les fichiers >> exemples >> RP2040 ; essayez le programme "multicore" avec 2 boucles loop() et loop1()
