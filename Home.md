@@ -2,6 +2,8 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
+Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété même dans le numérique !
+
 # Pico joue de la sirène
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/b1961ce7-c8e0-4ef6-8107-5ca6a3d01012)
@@ -73,18 +75,6 @@ Et je choisis ma carte
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/4d5ecf8c-65b9-410d-8045-8e43ad65d6d6)
 
 Linux en version minimale avec [fuzix-on-raspberry-pi-pico](https://www.raspberrypi.com/news/how-to-get-started-with-fuzix-on-raspberry-pi-pico/)
-
-Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété même dans le numérique !
-
-1. [installation de l'interface](#installation)
-1. [Consoles de jeux](#console)
-1. [afficher la température](#affichage)
-1. [Créer un périphériques USB sous PICO](#USB)
-1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
-1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
-1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
-
-L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) est vaste ; découvrez des  [montages](https://github.com/anumby-source/jouets/wiki/Montages) en quelques clics pour faire des [jouets](https://github.com/anumby-source/jouets/wiki) avec des [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino), les nouveaux modules [raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki) ou avec du wifi les petits esp [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
 # Programme RUST sur pico
 
@@ -403,7 +393,16 @@ Comment choisir ? J'aime bien les revues comme Elektor [source](https://www.elek
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/0d30d6b6-1ddb-4363-b0e6-050914c4dd66)
 
 
-# liens utiles
+1. [installation de l'interface](#installation)
+1. [Consoles de jeux](#console)
+1. [afficher la température](#affichage)
+1. [Créer un périphériques USB sous PICO](#USB)
+1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
+1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+
+L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) est vaste ; découvrez des  [montages](https://github.com/anumby-source/jouets/wiki/Montages) en quelques clics pour faire des [jouets](https://github.com/anumby-source/jouets/wiki) avec des [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino), les nouveaux modules [raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki) ou avec du wifi les petits esp [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+
 
 * [Math](https://github.com/anumby-source/jouets/wiki/Math)
 * [Rust](https://github.com/anumby-source/jouets/wiki/Rust)
@@ -413,7 +412,6 @@ Comment choisir ? J'aime bien les revues comme Elektor [source](https://www.elek
 * [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 * [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 
-Pages connexes :
 
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
