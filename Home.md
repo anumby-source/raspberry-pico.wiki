@@ -6,10 +6,18 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/b1961ce7-c8e0-4ef6-8107-5ca6a3d01012)
 
-Ce n'est pas du mozart encore ; très simple à monter ; un buzzer sur la carte et Pico peut jouer de la musique
+Ce n'est pas du mozart encore ; très simple à monter ; un buzzer sur la carte (pin 16) et Pico peut jouer de la musique
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/00f873ac-ce5d-4284-a6f6-76ac353b784f)
 
+    void setup() {
+    }
+    void loop() {
+      for (int i = 100; i < 1000; i += 1) {
+        tone(16, i);
+        delayMicroseconds(1000);
+      }
+    }
 
 # Pico a du cœur
 
