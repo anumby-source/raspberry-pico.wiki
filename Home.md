@@ -4,6 +4,8 @@
 
 # Pico joue de la sirène
 
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/b1961ce7-c8e0-4ef6-8107-5ca6a3d01012)
+
 Ce n'est pas du mozart encore ; très simple à monter ; un buzzer sur la carte et Pico peut jouer de la musique
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/00f873ac-ce5d-4284-a6f6-76ac353b784f)
