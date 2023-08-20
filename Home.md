@@ -307,13 +307,15 @@ amusez vous à transformer le pico en une console de jeux avec les codes [ici](h
 
 [console de jeux](https://github.com/anumby-source/raspberry-pico/blob/main/invader/read-me-console-jeux.pdf)
 
-# affichage
+# affichage de la température
 
-Un pico relié à un affichage pour lire la température. Pas de capteur : nous utilisons le capteur interne du pico. Pas de soudure : l'afficheur basse consommation OLED se branche directement sur le pico avec une rallonge de cable Dupont femelle-femelle 
+Un pico relié à un affichage pour lire la température. Pas de capteur : nous utilisons le capteur interne du pico. Pas de soudure : l'afficheur basse consommation OLED se branche directement sur le pico avec une rallonge de câble Dupont femelle-femelle 
 
 ![image](https://user-images.githubusercontent.com/90700891/191675969-aa3a8d13-78e8-4aed-9b65-eaced76f28c0.png)
 
 code [ici](https://github.com/anumby-source/raspberry-pico/tree/main/temperature)
+
+affichage de la température avec un montage sans soudure !
 
 # IR 
 
