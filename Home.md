@@ -4,6 +4,12 @@
 
 Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété même dans le numérique !
 
+# Pico pour faire un instrument de mesure
+
+Pour avoir un spectre audio sur 2 voies ( droite et gauche ) un pico suffit ; je peux même en faire un [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/271dcec5-da6d-4ca8-baba-49bdd89ccbf1)
+
 # Pico joue de la sirène
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/b1961ce7-c8e0-4ef6-8107-5ca6a3d01012)
