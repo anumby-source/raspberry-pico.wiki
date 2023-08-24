@@ -4,7 +4,16 @@
 
 Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété même dans le numérique !
 
-# Pico pour jouer une mélodie
+# Pico avec l'environnement Arduino
+
+## une belle led colorée pour jouer 
+
+https://github.com/anumby-source/raspberry-pico/assets/90700891/5723fb0a-e353-4aa1-9e54-eb99ef22b975
+
+
+Nous utilisons la led de couleur : nous pouvons faire varier la couleur.
+
+## Pico pour jouer une mélodie
 
 Le son est rustique ; un buzzer est branché pin 16 ; c'est tout
 
@@ -12,13 +21,13 @@ Le son est rustique ; un buzzer est branché pin 16 ; c'est tout
 
 La version de l'hymne de l'[Ukraine](https://github.com/anumby-source/raspberry-pico/blob/main/National%20Anthem%20-%20Ukraine.mid) code [ici](https://github.com/anumby-source/raspberry-pico/tree/main/ukraine)
 
-# Pico pour faire un instrument de mesure
+## Pico pour faire un instrument de mesure
 
 Pour avoir un spectre audio sur 2 voies ( droite et gauche ) un pico suffit ; je peux même en faire un [oscilloscope](https://github.com/arnaudrco/exemples/wiki/Oscilloscope)
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/271dcec5-da6d-4ca8-baba-49bdd89ccbf1)
 
-# Pico joue de la sirène
+## Pico joue de la sirène
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/b1961ce7-c8e0-4ef6-8107-5ca6a3d01012)
 
@@ -35,7 +44,7 @@ Ce n'est pas du mozart encore ; très simple à monter ; un buzzer sur la carte 
       }
     }
 
-# Pico a du cœur
+## Pico a du cœur
 
 Le Pico a 2 coeurs ; je reprends les fichiers >> exemples >> RP2040 ; essayez le programme "multicore" avec 2 boucles loop() et loop1()
 
@@ -67,7 +76,7 @@ les 2 cœurs C0 et C1 répondent simultanément
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/03e930cd-0787-4003-86a0-effd35e3ef74)
 
 
-# Pico avec l'environnement Arduino
+# l'environnement Arduino
 
 Le Pico est utilisable avec l'environnement Arduino [ici](https://www.upesy.fr/blogs/tutorials/install-raspberry-pi-pico-on-arduino-ide-software#) en copiant dans les préférences :
 
