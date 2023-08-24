@@ -10,6 +10,9 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 https://github.com/anumby-source/raspberry-pico/assets/90700891/5723fb0a-e353-4aa1-9e54-eb99ef22b975
 
+Pour l'instant, tout l'environnement arduino n'existe pas sur pico ; NeoPixelConnect marche bien ; code [ici](https://github.com/anumby-source/raspberry-pico/tree/main/neo)
+
+    #include <NeoPixelConnect.h>
 
 Nous utilisons la led de couleur : nous pouvons faire varier la couleur.
 
