@@ -6,6 +6,11 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 # Pico avec l'environnement Arduino
 
+## lecteur MP3
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8260cbb6-46a3-461e-85ca-bb5164767fd5)
+
+
 ## une belle led colorée pour jouer 
 
 https://github.com/anumby-source/raspberry-pico/assets/90700891/5723fb0a-e353-4aa1-9e54-eb99ef22b975
