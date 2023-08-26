@@ -368,15 +368,9 @@ le pico prend le contrôle de la souris et la déplace de 100 pixels toutes les 
 
 # Distance
 
-Nous utilisons le capteur à ultrason [raspberry-pi-pico-ultrasonic-sensor](https://www.tomshardware.com/how-to/raspberry-pi-pico-ultrasonic-sensor)
+Nous utilisons le capteur à ultrason [raspberry-pi-pico-ultrasonic-sensor](https://www.tomshardware.com/how-to/raspberry-pi-pico-ultrasonic-sensor). Le montage est sans fil : il suffit de placer le capteur GND devant GND, echo pin 21, trig pin 20
 
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/9b02ca85-89b3-4de5-b7a4-82fc2ab6da70)
-
-Le montage
-
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8c148dc7-dfc4-4fee-876d-8fba3c97191f)
-
-[code](https://www.freva.com/fr/capteur-de-distance-ultrason-hc-sr04-avec-raspberry-pi-pico/)
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/dcf8956f-1e44-40d9-afaa-dca7e782be64)
 
 from machine import Pin, time_pulse_us
 import time
