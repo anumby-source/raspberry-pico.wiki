@@ -122,17 +122,12 @@ Comment choisir ? J'aime bien les revues comme Elektor [source](https://www.elek
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/0d30d6b6-1ddb-4363-b0e6-050914c4dd66)
 
 
-1. [installation de l'interface](#installation)
-1. [Consoles de jeux](#console)
-1. [afficher la température](#affichage)
-1. [Créer un périphériques USB sous PICO](#USB)
-1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
-1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
-1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
-
 L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) est vaste ; découvrez des  [montages](https://github.com/anumby-source/jouets/wiki/Montages) en quelques clics pour faire des [jouets](https://github.com/anumby-source/jouets/wiki) avec des [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino), les nouveaux modules [raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki) ou avec du wifi les petits esp [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
 
+1. [Développements de code CROUS en micro python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
+1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
 * [Math](https://github.com/anumby-source/jouets/wiki/Math)
 * [Rust](https://github.com/anumby-source/jouets/wiki/Rust)
 * [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
