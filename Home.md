@@ -8,6 +8,12 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 ## lecteur MP3
 
+Le son n'est pas fort sans amplificateur 
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/e5e399c5-661a-4d0a-96f0-775f389d2398)
+
+Le code proposé par [Adafruit](https://www.hackster.io/news/adafruit-s-kattni-rembor-shows-how-easy-it-is-to-play-mp3s-on-a-raspberry-pi-pico-via-circuitpython-f93e7b02956c)
+
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8260cbb6-46a3-461e-85ca-bb5164767fd5)
 
 
