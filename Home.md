@@ -6,17 +6,6 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 # Pico avec l'environnement Arduino
 
-## lecteur MP3
-
-Le son n'est pas fort sans amplificateur 
-
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/e5e399c5-661a-4d0a-96f0-775f389d2398)
-
-Le code proposé par [Adafruit](https://www.hackster.io/news/adafruit-s-kattni-rembor-shows-how-easy-it-is-to-play-mp3s-on-a-raspberry-pi-pico-via-circuitpython-f93e7b02956c)
-
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8260cbb6-46a3-461e-85ca-bb5164767fd5)
-
-
 ## une belle led colorée pour jouer 
 
 https://github.com/anumby-source/raspberry-pico/assets/90700891/5723fb0a-e353-4aa1-9e54-eb99ef22b975
@@ -249,13 +238,23 @@ Le fonctionnement sous circuitpython est très différent au démarrage que micr
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/d96bb334-e6a0-4dbe-a2fa-f4f9c7ddeaa0)
 
+### lecteur MP3 avec circuitpython
+
+Le son n'est pas fort sans amplificateur 
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/e5e399c5-661a-4d0a-96f0-775f389d2398)
+
+Le code proposé par [Adafruit](https://www.hackster.io/news/adafruit-s-kattni-rembor-shows-how-easy-it-is-to-play-mp3s-on-a-raspberry-pi-pico-via-circuitpython-f93e7b02956c)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8260cbb6-46a3-461e-85ca-bb5164767fd5)
+
+
+
 ## Mu
 
 L'interface Mu que je recommande pour circuitpython donne accès directement aux fichiers avec une bonne console de communication nommée REPL (Read Eval Print Loop )
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/b5231c18-6b7a-4133-8f9c-cfe065d7565e)
-
-
 
 ![Mu](https://github.com/anumby-source/raspberry-pico/assets/90700891/fd8a2f0e-325d-4e98-a91e-9821beed57b6)
 
@@ -266,7 +265,6 @@ Il n'y a pas de bouton "stop" sur Mu : j'utilise le bouton REPL qui lance la con
 Thonny a un bouton stop moins efficace. Nous allons voir d'autres interfaces logicielles CROUS
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/4cb7a05a-1cb6-4a99-a775-5761aac2f35c)
-
 
 # séances CROUS
 
@@ -369,6 +367,12 @@ le pico prend le contrôle de la souris et la déplace de 100 pixels toutes les 
 [accès aux codes](https://github.com/anumby-source/raspberry-pico)
 
 # Distance
+
+Nous utilisons le capteur à ultrason [raspberry-pi-pico-ultrasonic-sensor](https://www.tomshardware.com/how-to/raspberry-pi-pico-ultrasonic-sensor)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/9b02ca85-89b3-4de5-b7a4-82fc2ab6da70)
+
+Le montage
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8c148dc7-dfc4-4fee-876d-8fba3c97191f)
 
