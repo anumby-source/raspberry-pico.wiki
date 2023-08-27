@@ -6,6 +6,8 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 # Pico avec l'environnement Arduino
 
+Le Pico est plus récent que l'arduino : il n'a pas encore toutes les librairies ni la facilité d'utilisation ; il est plus rapide avec un double cœur et nous utiliserons un clone muni d'une diode colorée pour réaliser des montages sans soudure à ultrason ou un Big Ben donnant la température ! 
+
 ## une belle led colorée pour jouer 
 
 https://github.com/anumby-source/raspberry-pico/assets/90700891/5723fb0a-e353-4aa1-9e54-eb99ef22b975
