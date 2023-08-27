@@ -95,7 +95,12 @@ J'installe le gestionnaire des cartes
 
 Et je choisis ma carte
 
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/734362a9-05b2-4117-8bb2-640ec81d1236)
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/ae5f57ec-a7f4-4603-8076-73a0af38b56f)
+
+Il y a beaucoup de choix : le constructeur est VCC-GND RP2040
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8f4dddc5-60f6-4a1b-a797-87f4ae66b116)
+
 
 
 # Linux sur pico
