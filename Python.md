@@ -16,6 +16,12 @@ Il est très économique. Jouons avec pour réparer ou refaire de nouveaux jouet
 
 https://github.com/anumby-source/raspberry-pico/assets/90700891/479d17c9-26f7-4227-b2de-3c9ebf60305d
 
+## plan constructeur du module
+
+Ce modèle est peu documenté ; la diode multicolore est pin 23 ; documentation  [ici](https://wiki.seeedstudio.com/XIAO-RP2040-with-MicroPython/)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/80366eca-0ce6-4fe1-b772-d1e3ddf7132e)
+
 En appuyant sur BOOT : cliquez sur BOOT tout en le branchant sur la prise USB pour faire apparaître le contenu du pico
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/443d73cc-8c2e-4244-88e0-a57ff2035cb5)
@@ -83,12 +89,6 @@ Une bibliothèque est nécessaire pour la diode LED. Le fichier ws2812.py est di
              led.pixels_fill(color)
              led.pixels_show()
              utime.sleep(0.2)
-
-## plan constructeur du module
-
-Ce modèle est peu documenté ; la diode multicolore est pin 23 ; documentation  [ici](https://wiki.seeedstudio.com/XIAO-RP2040-with-MicroPython/)
-
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/80366eca-0ce6-4fe1-b772-d1e3ddf7132e)
 
 ## Premier montage sans composant Big Ben
 
