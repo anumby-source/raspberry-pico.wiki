@@ -241,8 +241,8 @@ Nous utilisons le capteur à ultrason [raspberry-pi-pico-ultrasonic-sensor](http
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/dcf8956f-1e44-40d9-afaa-dca7e782be64)
 
-from machine import Pin, time_pulse_us
-import time
+    from machine import Pin, time_pulse_us
+    import time
 
     SOUND_SPEED=340 # Vitesse du son dans l'air
     TRIG_PULSE_DURATION_US=10
