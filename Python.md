@@ -237,6 +237,8 @@ le pico prend le contrôle de la souris et la déplace de 100 pixels toutes les 
 
 # Distance
 
+## calcul de la distance sans soudure 
+
 Nous utilisons le capteur à ultrason [raspberry-pi-pico-ultrasonic-sensor](https://www.tomshardware.com/how-to/raspberry-pi-pico-ultrasonic-sensor). Le montage est sans fil : il suffit de placer le capteur GND devant GND, echo pin 21, trig pin 20
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/dcf8956f-1e44-40d9-afaa-dca7e782be64)
@@ -273,6 +275,10 @@ Nous utilisons le capteur à ultrason [raspberry-pi-pico-ultrasonic-sensor](http
 
      print(f"Distance : {distance_cm} cm")
      time.sleep_ms(500)
+
+## calcul de la distance sans soudure avec un affichage par couleur 
+
+nous utilisons la diode colorée !
 
 
 # documentation en pdf
