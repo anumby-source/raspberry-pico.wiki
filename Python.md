@@ -135,7 +135,12 @@ Le code proposé par [Adafruit](https://www.hackster.io/news/adafruit-s-kattni-r
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8260cbb6-46a3-461e-85ca-bb5164767fd5)
 
-
+    import board, audiomp3, audiopwmio
+    audio = audiopwmio.PWMAudioOut(board.GP16)
+    decoder = audiomp3.MP3Decoder(open("upbeats.mp3", "rb"))
+    audio.play(decoder)
+    while audio.playing:
+     pass
 
 ## Mu
 
