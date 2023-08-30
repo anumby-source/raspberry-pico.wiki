@@ -4,6 +4,10 @@
 
 # Circuit Python
 
+Un micro logiciel spécifique [ici](https://circuitpython.org/board/vcc_gnd_yd_rp2040/)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/fdd359fe-48cf-4f40-b137-d3c1c0d98310)
+
 Le fonctionnement sous circuitpython est très différent au démarrage que micropython ; circuitpython a certains avantages pour les  composants  vendus par Adafruit [ici](https://andywarburton.co.uk/2023/i-asked-chatgpt-which-is-better-circuitpython-or-micropython/). 
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/d96bb334-e6a0-4dbe-a2fa-f4f9c7ddeaa0)
