@@ -81,7 +81,7 @@ les 2 cœurs C0 et C1 répondent simultanément
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/03e930cd-0787-4003-86a0-effd35e3ef74)
 
 
-# l'environnement Arduino
+# installation du clone dans l'environnement Arduino
 
 Le Pico est utilisable avec l'environnement Arduino [ici](https://www.upesy.fr/blogs/tutorials/install-raspberry-pi-pico-on-arduino-ide-software#) en copiant dans les préférences :
 
