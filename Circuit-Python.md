@@ -50,5 +50,5 @@ Thonny a un bouton stop moins efficace. Nous allons voir d'autres interfaces log
 Je ne recommande pas circuitpython pour débuter : 
 
 * le fonctionnement sous circuitpython est trop différent au démarrage que micropython plus universel
-* circuitpython ne prend pas en compte les clones non produit par le vendeur 
+* circuitpython ne prend pas en compte les clones non produits par le vendeur 
 * l'interpréteur est lourd et la mémoire restante est très faible : moins de 3 Mo pour les fichiers MP3 dans le lecteur 
