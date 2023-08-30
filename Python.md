@@ -22,6 +22,11 @@ Ce modèle est peu documenté ; la diode multicolore est pin 23 ; documentation 
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/80366eca-0ce6-4fe1-b772-d1e3ddf7132e)
 
+Pour ce clone de Pico, la diode n'est pas toujours activée. Pour accéder à la led colorée une soudure entre les 2 plots RGB suffit pour donner l'accès à la pin 23 pour avoir des couleurs
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/f0d288a1-62eb-49ae-8d93-e50ce6fd0eea)
+
+
 En appuyant sur BOOT : cliquez sur BOOT tout en le branchant sur la prise USB pour faire apparaître le contenu du pico
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/443d73cc-8c2e-4244-88e0-a57ff2035cb5)
