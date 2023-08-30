@@ -2,9 +2,9 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
-# circuitpython
+# Circuit Python
 
-Le fonctionnement sous circuitpython est très différent au démarrage que micropython ; circuitpython a certains avantages pour les librairies de composants comme ceux vendus par Adafruit [ici](https://andywarburton.co.uk/2023/i-asked-chatgpt-which-is-better-circuitpython-or-micropython/). 
+Le fonctionnement sous circuitpython est très différent au démarrage que micropython ; circuitpython a certains avantages pour les  composants  vendus par Adafruit [ici](https://andywarburton.co.uk/2023/i-asked-chatgpt-which-is-better-circuitpython-or-micropython/). 
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/d96bb334-e6a0-4dbe-a2fa-f4f9c7ddeaa0)
 
@@ -41,3 +41,10 @@ Thonny a un bouton stop moins efficace. Nous allons voir d'autres interfaces log
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/4cb7a05a-1cb6-4a99-a775-5761aac2f35c)
 
+# conclusion personnelle
+
+Je ne recommande pas circuitpython pour débuter : 
+
+* le fonctionnement sous circuitpython est trop différent au démarrage que micropython plus universel
+* circuitpython ne prend pas en compte les clones non produit par le vendeur 
+* l'interpréteur est lourd et la mémoire restante est très faible : moins de 3 Mo pour les fichiers MP3 dans le lecteur 
