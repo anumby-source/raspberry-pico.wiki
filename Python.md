@@ -115,11 +115,6 @@ Le schéma complet de ce clone
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/3feb8761-dfac-41bc-a0dc-d7b33e1d734f)
 
-Un micro logiciel spécifique [ici](https://circuitpython.org/board/vcc_gnd_yd_rp2040/)
-
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/fdd359fe-48cf-4f40-b137-d3c1c0d98310)
-
-
 
 # installation 
 
