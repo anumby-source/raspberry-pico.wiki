@@ -2,7 +2,13 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
-Pas riche en mémoire avec 2 Mo mais rp2040 zero est miniature ; il a une LED colorée en GPIO 16
+Pas riche en mémoire avec 2 Mo mais le RP2040 zero est miniature ; il a une LED colorée en GPIO 16
+
+* 2 × SPI
+* 2 × I2C
+* 2 × UART
+* 4 × 12-bit ADC 
+* 16 × PWM 
 
 https://www.electroschematics.com/raspberry-pi-2/
 
