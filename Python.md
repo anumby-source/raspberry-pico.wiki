@@ -119,22 +119,6 @@ Un micro logiciel spécifique [ici](https://circuitpython.org/board/vcc_gnd_yd_r
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/fdd359fe-48cf-4f40-b137-d3c1c0d98310)
 
-## Mu
-
-L'interface Mu que je recommande pour circuitpython donne accès directement aux fichiers avec une bonne console de communication nommée REPL (Read Eval Print Loop )
-
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/b5231c18-6b7a-4133-8f9c-cfe065d7565e)
-
-![Mu](https://github.com/anumby-source/raspberry-pico/assets/90700891/fd8a2f0e-325d-4e98-a91e-9821beed57b6)
-
-Il n'y a pas de bouton "stop" sur Mu : j'utilise le bouton REPL qui lance la console comme pour un arduino. 
-
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/75021dd2-87a3-4b8c-be0c-95691ac0f806)
-
-Thonny a un bouton stop moins efficace. Nous allons voir d'autres interfaces logicielles CROUS
-
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/4cb7a05a-1cb6-4a99-a775-5761aac2f35c)
-
 
 
 # installation 
