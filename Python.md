@@ -119,29 +119,6 @@ Un micro logiciel spécifique [ici](https://circuitpython.org/board/vcc_gnd_yd_r
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/fdd359fe-48cf-4f40-b137-d3c1c0d98310)
 
-## circuitpython
-
-Le fonctionnement sous circuitpython est très différent au démarrage que micropython ; circuitpython a certains avantages pour les librairies de composants comme ceux vendus par Adafruit [ici](https://andywarburton.co.uk/2023/i-asked-chatgpt-which-is-better-circuitpython-or-micropython/). 
-
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/d96bb334-e6a0-4dbe-a2fa-f4f9c7ddeaa0)
-
-### lecteur MP3 avec circuitpython
-
-Le son n'est pas fort sans amplificateur 
-
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/e5e399c5-661a-4d0a-96f0-775f389d2398)
-
-Le code proposé par [Adafruit](https://www.hackster.io/news/adafruit-s-kattni-rembor-shows-how-easy-it-is-to-play-mp3s-on-a-raspberry-pi-pico-via-circuitpython-f93e7b02956c)
-
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8260cbb6-46a3-461e-85ca-bb5164767fd5)
-
-    import board, audiomp3, audiopwmio
-    audio = audiopwmio.PWMAudioOut(board.GP16)
-    decoder = audiomp3.MP3Decoder(open("upbeats.mp3", "rb"))
-    audio.play(decoder)
-    while audio.playing:
-     pass
-
 ## Mu
 
 L'interface Mu que je recommande pour circuitpython donne accès directement aux fichiers avec une bonne console de communication nommée REPL (Read Eval Print Loop )
