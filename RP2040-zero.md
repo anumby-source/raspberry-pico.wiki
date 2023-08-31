@@ -2,7 +2,7 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
-# un Pico zéro pas plus gros qu'une carte SIM 
+# un Pico zéro pas plus gros qu'une carte SD 
 
 Pas riche en mémoire avec 2 Mo mais le RP2040 zero est miniature ; il a une LED colorée en GPIO 16
 
@@ -50,6 +50,9 @@ En modifiant la broche de la LED [premier-montage-sans-composant-big-ben](https:
 Pas de diode power j'ai ajouté une couleur pour les dizaines pour [big ben](https://github.com/anumby-source/raspberry-pico/blob/main/zero.py)
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8a4d4fde-f46b-465d-a8d2-9ae9ca92b853)
+
+https://github.com/anumby-source/raspberry-pico/assets/90700891/dc0fd236-9b02-44ca-a17f-e27683adf57b
+
 
 
 1. [Python](https://github.com/anumby-source/raspberry-pico/wiki/Python)
