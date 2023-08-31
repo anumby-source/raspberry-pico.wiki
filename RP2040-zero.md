@@ -16,6 +16,12 @@ https://www.electroschematics.com/raspberry-pi-2/
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/675583af-f648-483e-8339-dba8c9cf4597)
 
+# montage sans soudure
+
+## led de couleur
+
+Une bibliothèque est nécessaire pour la diode LED. Le fichier ws2812.py est disponible [ici](https://github.com/anumby-source/raspberry-pico/blob/main/ws2812.py) à charger dans le pico 
+
     from ws2812 import WS2812
     import utime
     import machine
@@ -38,6 +44,10 @@ https://www.electroschematics.com/raspberry-pi-2/
          led.pixels_fill(color)
          led.pixels_show()
          utime.sleep(0.2)
+
+En modifiant la broche de la LED [premier-montage-sans-composant-big-ben](https://github.com/anumby-source/raspberry-pico/wiki/Python#premier-montage-sans-composant-big-ben)
+
+
 
 1. [Python](https://github.com/anumby-source/raspberry-pico/wiki/Python)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
