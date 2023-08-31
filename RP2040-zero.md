@@ -49,6 +49,9 @@ En modifiant la broche de la LED [premier-montage-sans-composant-big-ben](https:
 
 Pas de diode power j'ai ajouté une couleur pour les dizaines pour [big ben](https://github.com/anumby-source/raspberry-pico/blob/main/zero.py)
 
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8a4d4fde-f46b-465d-a8d2-9ae9ca92b853)
+
+
 1. [Python](https://github.com/anumby-source/raspberry-pico/wiki/Python)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
