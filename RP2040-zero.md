@@ -16,7 +16,7 @@ https://www.electroschematics.com/raspberry-pi-2/
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/675583af-f648-483e-8339-dba8c9cf4597)
 
-   from ws2812 import WS2812
+    from ws2812 import WS2812
     import utime
     import machine
     BLACK = (0, 0, 0)
@@ -29,7 +29,7 @@ https://www.electroschematics.com/raspberry-pi-2/
     WHITE = (255, 255, 255)
     COLORS = (BLACK, RED, YELLOW, GREEN, CYAN, BLUE, PURPLE, WHITE)
 
- #led = WS2812(12,1)#WS2812(pin_num,led_count)
+    #led = WS2812(12,1)#WS2812(pin_num,led_count)
     led = WS2812(16,1)#WS2812(pin_num,led_count)
 
     while True:
