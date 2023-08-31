@@ -47,7 +47,7 @@ Une bibliothèque est nécessaire pour la diode LED. Le fichier ws2812.py est di
 
 En modifiant la broche de la LED [premier-montage-sans-composant-big-ben](https://github.com/anumby-source/raspberry-pico/wiki/Python#premier-montage-sans-composant-big-ben)
 
-
+Pas de diode power j'ai ajouté une couleur pour les dizaines pour [big ben](https://github.com/anumby-source/raspberry-pico/blob/main/zero.py)
 
 1. [Python](https://github.com/anumby-source/raspberry-pico/wiki/Python)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
