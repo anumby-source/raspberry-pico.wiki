@@ -51,9 +51,9 @@ Pas de diode power j'ai ajouté une couleur pour les dizaines pour [big ben](htt
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/8a4d4fde-f46b-465d-a8d2-9ae9ca92b853)
 
+23° Big Ben sonne 3 fois !
+
 https://github.com/anumby-source/raspberry-pico/assets/90700891/dc0fd236-9b02-44ca-a17f-e27683adf57b
-
-
 
 1. [Python](https://github.com/anumby-source/raspberry-pico/wiki/Python)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
