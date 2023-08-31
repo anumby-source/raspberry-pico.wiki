@@ -2,6 +2,8 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
+# un Pico zéro pas plus gros qu'une carte SIM 
+
 Pas riche en mémoire avec 2 Mo mais le RP2040 zero est miniature ; il a une LED colorée en GPIO 16
 
 * 2 × SPI
@@ -13,6 +15,29 @@ Pas riche en mémoire avec 2 Mo mais le RP2040 zero est miniature ; il a une LED
 https://www.electroschematics.com/raspberry-pi-2/
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/675583af-f648-483e-8339-dba8c9cf4597)
+
+   from ws2812 import WS2812
+    import utime
+    import machine
+    BLACK = (0, 0, 0)
+    RED = (255, 0, 0)
+    YELLOW = (255, 150, 0)
+    GREEN = (0, 255, 0)
+    CYAN = (0, 255, 255)
+    BLUE = (0, 0, 255)
+    PURPLE = (180, 0, 255)
+    WHITE = (255, 255, 255)
+    COLORS = (BLACK, RED, YELLOW, GREEN, CYAN, BLUE, PURPLE, WHITE)
+
+ #led = WS2812(12,1)#WS2812(pin_num,led_count)
+    led = WS2812(16,1)#WS2812(pin_num,led_count)
+
+    while True:
+      print("Beautiful color")
+      for color in COLORS: 
+         led.pixels_fill(color)
+         led.pixels_show()
+         utime.sleep(0.2)
 
 1. [Python](https://github.com/anumby-source/raspberry-pico/wiki/Python)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
