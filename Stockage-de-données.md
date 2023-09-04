@@ -4,6 +4,8 @@
 
 # sur carte SD
 
+J'utilise le montage [pico-and-rp2040](https://mischianti.org/2023/01/25/raspberry-pi-pico-and-rp2040-boards-how-to-use-sd-card-5/)
+
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/3152299a-9231-4427-a443-690d876910f2)
 
 # dans la mémoire interne du pico
