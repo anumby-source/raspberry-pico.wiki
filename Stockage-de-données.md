@@ -15,6 +15,11 @@ le code que j'ai testé [ici](https://github.com/anumby-source/raspberry-pico/tr
 * CS   - pin 17
 * SCK  - pin 18
 
+Cette bibliothèque est efficace ; un fichier est créé puis effacé ; ça marche !
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/20bc514d-ed0d-4c65-a522-be8253628102)
+
+
 # dans la mémoire interne du pico
 
 test en cours du stockage de données sur un raspberry pico
