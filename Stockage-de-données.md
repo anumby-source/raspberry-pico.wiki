@@ -2,7 +2,13 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
-le stockage de données sur un raspberry pico
+# sur carte SD
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/3152299a-9231-4427-a443-690d876910f2)
+
+# dans la mémoire interne du pico
+
+test en cours du stockage de données sur un raspberry pico
 
 Uploading Files to the [LittleFS File System](https://arduino-pico.readthedocs.io/en/latest/fs.html#uploading-files-to-the-littlefs-file-system)
 
