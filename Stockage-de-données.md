@@ -8,10 +8,10 @@ J'utilise le montage [pico-and-rp2040](https://mischianti.org/2023/01/25/raspber
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/3152299a-9231-4427-a443-690d876910f2)
 
-   ** MISO - pin 16
-   ** MOSI - pin 19
-   ** CS   - pin 17
-   ** SCK  - pin 18
+* MISO - pin 16
+* MOSI - pin 19
+* CS   - pin 17
+* SCK  - pin 18
 
 # dans la mémoire interne du pico
 
