@@ -22,6 +22,8 @@ Cette bibliothèque est efficace ; un fichier est créé puis effacé ; ça marc
 
 # dans la mémoire interne du pico
 
+Télécharger les outils [LittleFS File System](https://github.com/anumby-source/raspberry-pico/blob/main/tools.zip)
+
 test en cours du stockage de données sur un raspberry pico
 
 Uploading Files to the [LittleFS File System](https://arduino-pico.readthedocs.io/en/latest/fs.html#uploading-files-to-the-littlefs-file-system)
