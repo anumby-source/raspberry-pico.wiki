@@ -4,6 +4,8 @@
 
 # sur carte SD
 
+## environnement arduino C/C++
+
 J'utilise le montage [pico-and-rp2040](https://mischianti.org/2023/01/25/raspberry-pi-pico-and-rp2040-boards-how-to-use-sd-card-5/)
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/3152299a-9231-4427-a443-690d876910f2)
@@ -18,6 +20,23 @@ le code que j'ai testé [ici](https://github.com/anumby-source/raspberry-pico/tr
 Cette bibliothèque est efficace ; un fichier est créé puis effacé ; ça marche !
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/20bc514d-ed0d-4c65-a522-be8253628102)
+
+## en Python
+
+J'ai choisi le brochage 
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c6f0240f-cb66-4a9a-a444-fc30798d9a20)
+
+
+    from machine import Pin, SPI
+    import os, sdcard
+
+    spi = SPI(0)
+    sd = sdcard.SDCard(spi, Pin(28))
+    os.mount(sd, '/sd')
+    os.chdir('sd')
+    os.listdir()
+    print(open('readme.txt').read())
 
 
 # dans la mémoire interne du pico
