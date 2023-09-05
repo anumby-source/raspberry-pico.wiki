@@ -23,25 +23,17 @@ Cette bibliothèque est efficace ; un fichier est créé puis effacé ; ça marc
 
 ## en Python
 
-J'ai choisi le brochage 
+J'ai choisi le brochage avec un des ports SPI ( SPI 1 )
 
-![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c6f0240f-cb66-4a9a-a444-fc30798d9a20)
+    sck=machine.Pin(10),
+    mosi=machine.Pin(11),
+    miso=machine.Pin(8))
 
-
-    from machine import Pin, SPI
-    import os, sdcard
-
-    spi = SPI(0)
-    sd = sdcard.SDCard(spi, Pin(28))
-    os.mount(sd, '/sd')
-    os.chdir('sd')
-    os.listdir()
-    print(open('readme.txt').read())
+voici le code [ici](https://github.com/anumby-source/raspberry-pico/blob/main/Files/sd.py)
 
 Je peux voir un fichier enregistré 
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/a1ee4e97-174a-4b6c-86b7-3dd9f848561e)
-
 
 # dans la mémoire interne du pico
 
