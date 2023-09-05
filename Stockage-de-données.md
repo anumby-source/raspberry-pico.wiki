@@ -38,6 +38,10 @@ J'ai choisi le brochage
     os.listdir()
     print(open('readme.txt').read())
 
+Je peux voir un fichier enregistré 
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/a1ee4e97-174a-4b6c-86b7-3dd9f848561e)
+
 
 # dans la mémoire interne du pico
 
