@@ -4,6 +4,13 @@
 
 Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété même dans le numérique !
 
+# Consoles de jeux
+
+Les anciens arduinos devaient être programmés ; j'ai tout de suite commencé par jouer avec les picos en enregistrant les codes : pico est vu comme une clé USB en appuyant sur "boot" en le branchant ; Codes pour consoles de jeux [ici](https://github.com/anumby-source/raspberry-pico/tree/main/invader)
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c48238e1-3f19-446d-b485-7c3a14e8dfdc)
+
+
 # Pico avec l'environnement Arduino
 
 Le Pico est plus récent que l'arduino : il n'a pas encore toutes les librairies ni la facilité d'utilisation ; il est plus rapide avec un double cœur et nous utiliserons un clone muni d'une diode colorée pour réaliser des montages sans soudure à ultrason ou un Big Ben donnant la température ! 
