@@ -6,7 +6,7 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 # Consoles de jeux
 
-Les anciens arduinos devaient être programmés ; j'ai tout de suite commencé par jouer avec les picos en enregistrant les codes : pico est vu comme une clé USB en appuyant sur "boot" en le branchant ; Codes pour consoles de jeux [ici](https://github.com/anumby-source/raspberry-pico/tree/main/invader)
+Les anciens arduinos devaient être programmés ; il a fallu ajouter un écran mais j'ai tout de suite commencé par jouer avec les picos avec un "glisser-coller" d'un fichier : pico est vu comme une clé USB en appuyant sur "boot" en le branchant ; fichiers à recopier pour consoles de jeux [ici](https://github.com/anumby-source/raspberry-pico/tree/main/invader)
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c48238e1-3f19-446d-b485-7c3a14e8dfdc)
 
