@@ -131,6 +131,16 @@ A lire sur le site https://www.repaircafe-orsay.org/reprise-des-activites-dete/
 
 ## tutos
 
+### [leçons Raspberry](https://docs.sunfounder.com/projects/umsk-fr/fr/latest/04_pi_pico/pico_lesson01_button.html)
+
+suivez le guide ! Peu d'éléments sur l'utilisation wifi et Bluetooth mais 34 leçons sur les capteurs et quelques afficheurs
+
+
+<img width="1001" height="565" alt="image" src="https://github.com/user-attachments/assets/04715f27-acd0-4154-8950-9dd7e68f89b4" />
+
+
+### revues
+
 Comment choisir ? J'aime bien les revues comme Elektor [source](https://www.elektormagazine.com/news/introducing-raspberry-pi-rp2040-microcontroller-pico-board)
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/0d30d6b6-1ddb-4363-b0e6-050914c4dd66)
