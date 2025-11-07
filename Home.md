@@ -4,6 +4,22 @@
 
 Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété même dans le numérique !
 
+# changer la couleur avec votre main 
+
+comment faire changer la couleur avec ma main ? j'utilise un détecteur à ultrason ; aucune soudure n'est nécessaire
+
+<img width="804" height="582" alt="image" src="https://github.com/user-attachments/assets/504826a7-fa82-46bd-ab4c-ee7fa2caedfb" />
+
+    echo_pin = Pin(21, Pin.IN)
+    trig_pin = Pin(20, Pin.OUT)
+    plus = Pin(19, Pin.OUT)
+
+
+code [ICI](https://github.com/anumby-source/raspberry-pico/blob/main/ultra-son/boot.py)
+
+Vasilisa m'a demandé de faire un mur murmurant : mettre en route un appareil lorsque l'on se rapproche ; le détecteur peut être réglé sur une distance donnée ; le signal est lu sur une broche du pico.
+
+
 # Consoles de jeux
 
 Les anciens arduinos devaient être programmés ; il a fallu ajouter un écran mais j'ai tout de suite commencé par jouer avec les picos avec un "glisser-coller" d'un fichier : pico est vu comme une clé USB en appuyant sur "boot" en le branchant ; fichiers à recopier pour consoles de jeux [ici](https://github.com/anumby-source/raspberry-pico/tree/main/invader)
