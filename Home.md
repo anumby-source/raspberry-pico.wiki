@@ -10,12 +10,11 @@ comment faire changer la couleur avec ma main ? j'utilise un détecteur à ultra
 
 <img width="718" height="520" alt="image" src="https://github.com/user-attachments/assets/1431cc4e-4e0e-44f5-96c5-7323de9cadc3" />
 
-Le détecteur est installé sur les broches 18 à 21
+Le détecteur est installé sur les broches 19 à 21
 
     echo_pin = Pin(21, Pin.IN)
     trig_pin = Pin(20, Pin.OUT)
     plus = Pin(19, Pin.OUT)
-
 
 code [ICI](https://github.com/anumby-source/raspberry-pico/blob/main/ultra-son/boot.py)
 
