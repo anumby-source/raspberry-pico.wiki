@@ -4,6 +4,11 @@
 
 Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété même dans le numérique !
 
+# pico pi zero
+
+<img width="498" height="167" alt="image" src="https://github.com/user-attachments/assets/5593d286-a5c0-4b0c-8d76-a83de81139be" />
+
+
 # changer la couleur avec votre main 
 
 comment faire changer la couleur avec ma main ? j'utilise un détecteur à ultrason ; aucune soudure n'est nécessaire
