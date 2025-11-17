@@ -6,9 +6,13 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 # pico pi zero
 
-devinette sur quelle broche est la LED néopixel : pin 21 
+devinette sur quelle broche est la LED néopixel : pin 16 
 
 <img width="498" height="167" alt="image" src="https://github.com/user-attachments/assets/5593d286-a5c0-4b0c-8d76-a83de81139be" />
+
+[Code](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32S3/neo.py) en changeant le numero de broche : 16 
+
+<img width="515" height="155" alt="image" src="https://github.com/user-attachments/assets/75e1f0bd-7438-4c9b-8bf5-b2a4f976c955" />
 
 
 # changer la couleur avec votre main 
