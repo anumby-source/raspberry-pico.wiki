@@ -14,6 +14,10 @@ devinette sur quelle broche est la LED néopixel : pin 16
 
 <img width="515" height="155" alt="image" src="https://github.com/user-attachments/assets/75e1f0bd-7438-4c9b-8bf5-b2a4f976c955" />
 
+ultrason
+
+<img width="736" height="402" alt="image" src="https://github.com/user-attachments/assets/badc727d-2465-4088-893a-fa96717c7189" />
+
 
 # changer la couleur avec votre main 
 
