@@ -6,6 +6,8 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 # pico pi zero
 
+devinette sur quelle broche est la LED néopixel : pin 21 
+
 <img width="498" height="167" alt="image" src="https://github.com/user-attachments/assets/5593d286-a5c0-4b0c-8d76-a83de81139be" />
 
 
