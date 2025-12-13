@@ -219,7 +219,7 @@ L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino
 * [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
 * [ Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
 
-[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+[Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 
 
 [Mots clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
