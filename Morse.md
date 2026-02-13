@@ -18,6 +18,63 @@ utilisation du micro INMP441
 
 https://www.instructables.com/ESP32-Mic-Testing-With-INMP441-and-DumbDisplay/
 
+Solution : ESP32 en périphérique Bluetooth (BLE ou A2DP)
+1. Configurer l'ESP32 :
+    - Lire l'audio de l'INMP441 (I2S).
+    - Transmettre l'audio via Bluetooth (BLE ou A2DP).
+2. Smartphone :
+    - Recevoir l'audio et le lire.
+
+Exemple avec ESP32 et Bluetooth Classic (A2DP)
+L'ESP32 envoie l'audio en Bluetooth vers le smartphone (comme un microphone Bluetooth).
+
+Code Exemple (ESP32 + A2DP)
+
+#include <BluetoothA2DPSource.h>
+#include <driver/i2s.h>
+
+BluetoothA2DPSource a2dp_source;
+const char* ssid = "ESP32-Audio";
+
+void setup() {
+  // Config I2S (INMP441)
+  i2s_config_t i2s_config = {
+    .mode = (i2s_mode_t)(I2S_MODE_MASTER | I2S_MODE_RX),
+    .sample_rate = 44100,
+    .bits_per_sample = I2S_BITS_PER_SAMPLE_16BIT,
+    .channel_format = I2S_CHANNEL_FMT_ONLY_LEFT,
+    .communication_format = I2S_COMM_FORMAT_I2S,
+    .intr_alloc_flags = ESP_INTR_FLAG_LEVEL1,
+    .dma_buf_count = 8,
+    .dma_buf_len = 1024,
+  };
+
+  i2s_pin_config_t pin_config = {
+    .bck_io_num = GPIO_NUM_18,   // SCK
+    .ws_io_num = GPIO_NUM_25,    // WS
+    .data_out_num = GPIO_NUM_26, // SD
+  };
+
+  i2s_driver_install(I2S_NUM_0, &i2s_config, 0, NULL);
+  i2s_set_pin(I2S_NUM_0, &pin_config);
+
+  // Config A2DP
+  a2dp_source.start(ssid, i2s_read);
+}
+
+void loop() {
+  // L'audio est transmis en Bluetooth
+}
+
+
+Smartphone
+1. Active le Bluetooth.
+2. Recherche "ESP32-Audio" et connecte-toi.
+3. Utilise une app audio (ex : "SoundSource" sur iOS/Android) pour écouter.
+
+Alternative : BLE avec app dédiée
+Si A2DP ne fonctionne pas, utilise BLE pour envoyer l'audio à une app spécifique (ex : "BLE Microphone" sur Play Store).
+
 
 
 1. [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
