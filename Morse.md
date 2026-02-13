@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/b73be2f3-86e3-4de0-afa5-2382e14378f1
 
 <img width="328" height="235" alt="image" src="https://github.com/user-attachments/assets/d18f3856-bddb-4198-84ea-6cdc87a00f82" />
 
-utilisation du micro INMP144
+utilisation du micro INMP441
 
 <img width="438" height="514" alt="image" src="https://github.com/user-attachments/assets/964b4909-d179-4b77-9d66-6e7287c7a3e8" />
 
